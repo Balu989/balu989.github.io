@@ -826,7 +826,7 @@ html[data-theme="light"] .skill-icon[src$="github.svg"] {
     }
 
     .about-photo-frame {
-        width: min(250px, 72vw);
+        width: min(160px, 44vw);
     }
 
     .section-title {
