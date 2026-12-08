@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Programming, AI, cloud, and data engineering skills of Balasubramanyam T.">
+    <meta name="theme-color" content="#08090d">
+    <title>Skills | Balasubramanyam T</title>
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem("portfolio-theme");
+                document.documentElement.dataset.theme = savedTheme === "light" ? "light" : "dark";
+            } catch (error) {
+                document.documentElement.dataset.theme = "dark";
+            }
+        }());
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="index.html" aria-label="Balasubramanyam T, return to home">BT</a>
+        <nav class="nav-actions" aria-label="Primary navigation">
+            <div class="page-links">
+                <a href="projects.html">Projects</a><a href="about.html">About</a><a href="research.html">Research</a><a href="skills.html" aria-current="page">Skills</a><a href="experience.html">Experience</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a>
+            </div>
+            <button class="nav-btn" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">Light</button>
+            <button class="nav-btn" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="menu-panel">Menu</button>
+        </nav>
+    </header>
+    <div class="menu-panel" id="menu-panel" aria-hidden="true">
+        <nav aria-label="Menu navigation">
+            <a href="projects.html">Projects</a><a href="about.html">About</a><a href="research.html">Research</a><a href="skills.html" aria-current="page">Skills</a><a href="experience.html">Experience</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a>
+        </nav>
+    </div>
+    <main>
+        <section class="section reveal" id="skills" aria-labelledby="page-title">
+            <div class="section-container">
+                <p class="project-category">Technical profile</p>
+                <h1 class="page-title" id="page-title">Skills</h1>
+                <div class="skills-grid">
+                    <div class="skills-category">
+                        <h2>Programming Languages</h2>
+                        <div class="skills-list">
+                            <span class="skill"><img class="skill-icon" src="assets/icons/python.svg" alt="" aria-hidden="true">Python</span>
+                            <span class="skill">SQL</span>
+                            <span class="skill"><img class="skill-icon" src="assets/icons/java.svg" alt="" aria-hidden="true">Java</span>
+                            <span class="skill"><img class="skill-icon" src="assets/icons/javascript.svg" alt="" aria-hidden="true">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="skills-category">
+                        <h2>Databases</h2>
+                        <div class="skills-list">
+                            <span class="skill"><img class="skill-icon" src="assets/icons/mysql.svg" alt="" aria-hidden="true">MySQL</span>
+                            <span class="skill"><img class="skill-icon" src="assets/icons/mongodb.svg" alt="" aria-hidden="true">MongoDB</span>
+                            <span class="skill"><img class="skill-icon" src="assets/icons/postgresql.svg" alt="" aria-hidden="true">PostgreSQL</span>
+                        </div>
+                    </div>
+                    <div class="skills-category">
+                        <h2>Data Engineering</h2>
+                        <div class="skills-list">
+                            <span class="skill">ETL Pipelines</span>
+                            <span class="skill"><img class="skill-icon" src="assets/icons/spark.svg" alt="" aria-hidden="true">PySpark</span>
+                            <span class="skill">Data Modeling</span>
+                            <span class="skill">Data Warehousing</span>
+                            <span class="skill">Incremental Loading</span>
+                            <span class="skill">Medallion Architecture</span>
+                            <span class="skill"><img class="skill-icon" src="assets/icons/aws.svg" alt="" aria-hidden="true">AWS S3</span>
+                            <span class="skill"><img class="skill-icon" src="assets/icons/aws.svg" alt="" aria-hidden="true">AWS Glue</span>
+                            <span class="skill"><img class="skill-icon" src="assets/icons/aws.svg" alt="" aria-hidden="true">Amazon Redshift</span>
+                        </div>
+                    </div>
+                    <div class="skills-category">
+                        <h2>Cloud, AI and Tools</h2>
+                        <div class="skills-list">
+                            <span class="skill"><img class="skill-icon" src="assets/icons/aws.svg" alt="" aria-hidden="true">AWS</span>
+                            <span class="skill"><img class="skill-icon" src="assets/icons/azure.svg" alt="" aria-hidden="true">Microsoft Azure</span>
+                            <span class="skill"><img class="skill-icon" src="assets/icons/git.svg" alt="" aria-hidden="true">Git</span>
+                            <span class="skill"><img class="skill-icon" src="assets/icons/github.svg" alt="" aria-hidden="true">GitHub</span>
+                            <span class="skill"><img class="skill-icon" src="assets/icons/fastapi.svg" alt="" aria-hidden="true">FastAPI</span>
+                            <span class="skill">LangGraph</span><span class="skill">RAG</span><span class="skill">Prompt Engineering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer"><span>© <span id="year"></span> Balasubramanyam T</span><span>Built with HTML, CSS, and JavaScript</span></footer>
+    <script src="script.js"></script>
+</body>
+</html>

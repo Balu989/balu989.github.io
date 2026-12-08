@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Professional experience of Balasubramanyam T.">
+    <meta name="theme-color" content="#08090d">
+    <title>Experience | Balasubramanyam T</title>
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem("portfolio-theme");
+                document.documentElement.dataset.theme = savedTheme === "light" ? "light" : "dark";
+            } catch (error) {
+                document.documentElement.dataset.theme = "dark";
+            }
+        }());
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="index.html" aria-label="Balasubramanyam T, return to home">BT</a>
+        <nav class="nav-actions" aria-label="Primary navigation">
+            <div class="page-links">
+                <a href="projects.html">Projects</a><a href="about.html">About</a><a href="research.html">Research</a><a href="skills.html">Skills</a><a href="experience.html" aria-current="page">Experience</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a>
+            </div>
+            <button class="nav-btn" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">Light</button>
+            <button class="nav-btn" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="menu-panel">Menu</button>
+        </nav>
+    </header>
+    <div class="menu-panel" id="menu-panel" aria-hidden="true">
+        <nav aria-label="Menu navigation">
+            <a href="projects.html">Projects</a><a href="about.html">About</a><a href="research.html">Research</a><a href="skills.html">Skills</a><a href="experience.html" aria-current="page">Experience</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a>
+        </nav>
+    </div>
+    <main>
+        <section class="section reveal" id="experience" aria-labelledby="page-title">
+            <div class="section-container">
+                <p class="project-category">Career</p>
+                <h1 class="page-title" id="page-title">Experience</h1>
+                <article class="experience-card">
+                    <div class="experience-heading">
+                        <h2>Programming Analyst Intern — Cognizant</h2>
+                        <span>Mar 2026 – Jun 2026 · Chennai, India</span>
+                    </div>
+                    <ul>
+                        <li>Supported cloud-based data processing using Amazon S3, AWS Glue, AWS Lambda, IAM, and Amazon Redshift.</li>
+                        <li>Created ETL workflows with Python and SQL to ingest, transform, and integrate data across cloud environments.</li>
+                        <li>Conducted data quality checks, cleansing, and SQL query optimization to improve data reliability and analytical performance.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer"><span>© <span id="year"></span> Balasubramanyam T</span><span>Built with HTML, CSS, and JavaScript</span></footer>
+    <script src="script.js"></script>
+</body>
+</html>
