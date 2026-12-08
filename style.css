@@ -622,6 +622,9 @@ html[data-theme="light"] .skill-icon[src$="github.svg"] {
 }
 
 .about-photo-frame {
+    width: 100%;
+    max-width: 300px;
+    justify-self: center;
     aspect-ratio: 1;
     padding: 5px;
     overflow: hidden;
